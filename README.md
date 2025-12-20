@@ -160,23 +160,33 @@ SalesAI/
 ├── pyproject.toml          # Конфигурация проекта и зависимости
 ├── langgraph.json          # Конфигурация для LangGraph Studio
 ├── README.md               # Документация
+├── LICENSE                 # Лицензия Apache 2.0
 ├── env.example             # Пример переменных окружения
+├── .gitignore              # Игнорируемые файлы
 ├── src/
+│   ├── __init__.py
 │   ├── agent/
 │   │   ├── __init__.py     # Экспорт графа для Studio
 │   │   ├── graph.py        # Определение LangGraph агента
 │   │   └── state.py        # Определение состояния агента
+│   ├── bot/
+│   │   ├── __init__.py
+│   │   └── telegram.py     # Telegram-бот интеграция
 │   ├── data/
+│   │   ├── __init__.py
 │   │   ├── loader.py       # Загрузка прайс-листа
 │   │   └── parser.py       # Парсинг данных
 │   ├── tools/
+│   │   ├── __init__.py
 │   │   └── price_search.py # RAG tool для поиска услуг
 │   └── storage/
+│       ├── __init__.py
 │       └── sqlite.py       # SQLite checkpoint
 ├── data/
 │   └── price_list.csv      # Прайс-лист (не включен в git)
 └── scripts/
-    └── export_prices.py    # Скрипт экспорта прайс-листа
+    ├── export_prices.py    # Скрипт экспорта прайс-листа
+    └── run_bot.py          # Скрипт запуска Telegram-бота
 ```
 
 ## Telegram-бот (опционально)
