@@ -1,0 +1,10 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "sales_assistant": "src.agent:get_graph"
+  },
+  "env": ".env"
+}
+
+
+
